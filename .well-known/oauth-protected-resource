@@ -1,0 +1,12 @@
+{
+ "resource": "https://crouns100-design.github.io/mcp",
+ "authorization_servers": [
+  "https://crouns100-design.github.io"
+ ],
+ "scopes_supported": [
+  "openid"
+ ],
+ "bearer_methods_supported": [
+  "header"
+ ]
+}
